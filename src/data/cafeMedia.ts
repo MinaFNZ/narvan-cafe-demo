@@ -1,9 +1,9 @@
-import heroCourtyardImg from '../assets/images/hero_narvan_courtyard.jpg';
-import saffronCardamomTonicImg from '../assets/images/menu_saffron_cardamom_tonic.jpg';
-import pistachioCroissantImg from '../assets/images/menu_pistachio_cardamom_croissant.jpg';
-import roasteryPouroverImg from '../assets/images/roastery_pourover_craft.jpg';
-import interiorSalonImg from '../assets/images/gallery_interior_salon.jpg';
-import botanicalInfusionImg from '../assets/images/gallery_botanical_infusion.jpg';
+import heroCourtyardImg from '../assets/images/hero_narvan_courtyard.webp';
+import saffronCardamomTonicImg from '../assets/images/menu_saffron_cardamom_tonic.webp';
+import pistachioCroissantImg from '../assets/images/menu_pistachio_cardamom_croissant.webp';
+import roasteryPouroverImg from '../assets/images/roastery_pourover_craft.webp';
+import interiorSalonImg from '../assets/images/gallery_interior_salon.webp';
+import botanicalInfusionImg from '../assets/images/gallery_botanical_infusion.webp';
 
 export const HERO_MEDIA = {
   src: heroCourtyardImg,
